@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BigBazaar NZ - Product Detail</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">BigBazaar <span>NZ</span></a>
+
+      <form class="search-bar" role="search">
+        <input type="text" placeholder="Search products..." aria-label="Search products" />
+        <button type="submit">Search</button>
+      </form>
+
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="appliances.html">Appliances</a>
+        <a href="listing.html">Listing</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <p class="breadcrumb">
+      <a href="index.html">Home</a> &gt;
+      <a href="appliances.html">Appliances</a> &gt;
+      Product Detail
+    </p>
+
+    <section class="product-detail">
+      <div class="detail-image">
+        <img src="images/airfryer.png" alt="Philips Air Fryer" class="detail-real-img" />
+      </div>
+
+      <div class="detail-info">
+        <h1>Philips Air Fryer 5.5L</h1>
+        <p class="price large-price">$299</p>
+        <p class="rating">★★★★☆ <span>(124 reviews)</span></p>
+        <p>
+          Enjoy healthier cooking with this modern air fryer. It features fast air circulation,
+          multiple cooking presets, and a sleek design for everyday kitchen use.
+        </p>
+
+        <div class="qty-row">
+          <label for="product-qty">Quantity</label>
+          <input id="product-qty" type="number" value="1" min="1" />
+        </div>
+
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="cart.html">Add to Cart</a>
+          <a class="btn btn-outline" href="listing.html">Back to Listing</a>
+        </div>
+
+        <div class="detail-meta">
+          <div><strong>Warranty:</strong> 2 Years</div>
+          <div><strong>Delivery:</strong> Free on orders over $50</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-description card">
+      <h2>Product Description</h2>
+      <p>
+        This Philips Air Fryer is designed to make everyday cooking faster, easier, and healthier.
+        It uses rapid hot air circulation technology to cook food with less oil while still giving a crispy and delicious result.
+        The appliance is easy to use, simple to clean, and suitable for modern family kitchens.
+      </p>
+
+      <h3>Key Features</h3>
+      <ul class="feature-list">
+        <li>5.5L large cooking capacity</li>
+        <li>Fast air circulation technology</li>
+        <li>Easy-to-use digital controls</li>
+        <li>Modern and stylish design</li>
+        <li>Energy-efficient cooking</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>BigBazaar NZ</h3>
+        <p>Your trusted partner for quality home appliances in New Zealand.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="listing.html">Listing</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li>Help Center</li>
+          <li>Returns</li>
+          <li>Shipping Info</li>
+          <li>Warranty</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li>Email: support@bigbazaar.nz</li>
+          <li>Phone: 0800 123 456</li>
+          <li>Hours: Mon-Fri 9AM-6PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2026 BigBazaar NZ. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

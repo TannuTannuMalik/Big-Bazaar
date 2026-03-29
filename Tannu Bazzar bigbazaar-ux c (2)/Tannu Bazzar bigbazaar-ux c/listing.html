@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BigBazaar NZ - Product Listing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">BigBazaar <span>NZ</span></a>
+
+      <form class="search-bar" role="search">
+        <input type="text" placeholder="Search products..." aria-label="Search products" />
+        <button type="submit">Search</button>
+      </form>
+
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="appliances.html">Appliances</a>
+        <a class="active" href="listing.html">Listing</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <p class="breadcrumb">
+      <a href="index.html">Home</a> &gt;
+      <a href="appliances.html">Appliances</a> &gt;
+      Listing
+    </p>
+
+    <h1>Product Listing</h1>
+
+    <div class="listing-layout">
+      <aside class="filters">
+        <h3>Filters</h3>
+
+        <div class="filter-group">
+          <h4>Price Range</h4>
+          <label>
+            <input type="checkbox" class="price-filter" value="99" />
+            Under $99
+          </label>
+          <label>
+            <input type="checkbox" class="price-filter" value="299" />
+            Under $299
+          </label>
+          <label>
+            <input type="checkbox" class="price-filter" value="599" />
+            Under $599
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Brand</h4>
+          <label>
+            <input type="checkbox" class="brand-filter" value="Samsung" />
+            Samsung
+          </label>
+          <label>
+            <input type="checkbox" class="brand-filter" value="LG" />
+            LG
+          </label>
+          <label>
+            <input type="checkbox" class="brand-filter" value="Philips" />
+            Philips
+          </label>
+          <label>
+            <input type="checkbox" class="brand-filter" value="DeLonghi" />
+            De'Longhi
+          </label>
+        </div>
+
+        <button class="btn btn-outline clear-filters" type="button">
+          Clear All Filters
+        </button>
+      </aside>
+
+      <section class="listing-products">
+        <div class="listing-topbar">
+          <p id="product-count">Showing 4 products</p>
+
+          <select aria-label="Sort products">
+            <option>Sort by Popularity</option>
+            <option>Sort by Price</option>
+            <option>Sort by Rating</option>
+          </select>
+        </div>
+
+        <div class="product-grid two-columns">
+          <article class="product-card" data-price="299" data-brand="Philips">
+            <img src="images/airfryer.png" class="product-real-img" alt="Philips Air Fryer" />
+            <h3>Philips Air Fryer</h3>
+            <p class="price">$299</p>
+            <p class="rating">★★★★★ <span>(4.8)</span></p>
+            <a class="btn btn-primary" href="product.html">Add to Cart</a>
+          </article>
+
+          <article class="product-card" data-price="399" data-brand="LG">
+            <img src="images/pressureCooker.png" class="product-real-img" alt="LG Pressure Cooker" />
+            <h3>LG Pressure Cooker</h3>
+            <p class="price">$399</p>
+            <p class="rating">★★★★★ <span>(4.7)</span></p>
+            <a class="btn btn-primary" href="product.html">Add to Cart</a>
+          </article>
+
+          <article class="product-card" data-price="99" data-brand="DeLonghi">
+            <img src="images/toaster.jpg" class="product-real-img" alt="DeLonghi Toaster" />
+            <h3>De'Longhi Toaster</h3>
+            <p class="price">$99</p>
+            <p class="rating">★★★★☆ <span>(4.6)</span></p>
+            <a class="btn btn-primary" href="product.html">Add to Cart</a>
+          </article>
+
+          <article class="product-card" data-price="599" data-brand="Samsung">
+            <img src="images/doughMixer.png" class="product-real-img" alt="Samsung Dough Blender and Stand" />
+            <h3>Dough Blender and Stand</h3>
+            <p class="price">$599</p>
+            <p class="rating">★★★★☆ <span>(4.5)</span></p>
+            <a class="btn btn-primary" href="product.html">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>BigBazaar NZ</h3>
+        <p>Your trusted partner for quality home appliances in New Zealand.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="listing.html">Listing</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li>Help Center</li>
+          <li>Returns</li>
+          <li>Shipping Info</li>
+          <li>Warranty</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li>Email: support@bigbazaar.nz</li>
+          <li>Phone: 0800 123 456</li>
+          <li>Hours: Mon-Fri 9AM-6PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2026 BigBazaar NZ. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

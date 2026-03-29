@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BigBazaar NZ - Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">BigBazaar <span>NZ</span></a>
+
+      <form class="search-bar" role="search">
+        <input type="text" placeholder="Search products..." aria-label="Search products" />
+        <button type="submit">Search</button>
+      </form>
+
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="appliances.html">Appliances</a>
+        <a href="listing.html">Listing</a>
+        <a class="active" href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <p class="breadcrumb"><a href="index.html">Home</a> &gt; Cart</p>
+    <h1>Shopping Cart</h1>
+
+    <div class="cart-layout">
+      <section>
+        <div class="card cart-card">
+          <h2>Cart Items (2)</h2>
+
+          <div class="cart-table-head">
+            <span>Product</span>
+            <span>Price</span>
+            <span>Quantity</span>
+            <span>Total</span>
+            <span>Action</span>
+          </div>
+
+          <div class="cart-item" data-price="399">
+            <div class="cart-product">
+              <img class="cart-thumb-img" src="images/pressureCooker.png" alt="LG Pressure Cooker" />
+              <div>
+                <h3>LG Pressure Cooker</h3>
+              </div>
+            </div>
+            <div class="cart-price">$399.00</div>
+            <div class="qty-controls">
+              <button class="qty-btn minus" type="button">-</button>
+              <span class="qty-value">1</span>
+              <button class="qty-btn plus" type="button">+</button>
+            </div>
+            <div class="item-total">$399.00</div>
+            <button class="remove-btn" type="button">Remove</button>
+          </div>
+
+          <div class="cart-item" data-price="299">
+            <div class="cart-product">
+              <img class="cart-thumb-img" src="images/airfryer.png" alt="Philips Air Fryer" />
+              <div>
+                <h3>Philips Air Fryer</h3>
+              </div>
+            </div>
+            <div class="cart-price">$299.00</div>
+            <div class="qty-controls">
+              <button class="qty-btn minus" type="button">-</button>
+              <span class="qty-value">1</span>
+              <button class="qty-btn plus" type="button">+</button>
+            </div>
+            <div class="item-total">$299.00</div>
+            <button class="remove-btn" type="button">Remove</button>
+          </div>
+
+          <a class="btn btn-outline continue-btn" href="listing.html">Continue Shopping</a>
+        </div>
+
+        <div class="saved-section">
+          <h2>Saved For Later</h2>
+
+          <div class="saved-grid">
+            <article class="saved-card">
+              <img class="saved-img-real" src="images/kettle.png" alt="Electric Kettle" />
+              <h3>Electric Kettle</h3>
+              <p class="price">$149</p>
+              <div class="saved-actions">
+                <button class="btn btn-primary" type="button">Move to Cart</button>
+                <button class="btn btn-outline" type="button">Remove</button>
+              </div>
+            </article>
+
+            <article class="saved-card">
+              <img class="saved-img-real" src="images/toaster.jpg" alt="De'Longhi Toaster" />
+              <h3>De'Longhi Toaster</h3>
+              <p class="price">$99</p>
+              <div class="saved-actions">
+                <button class="btn btn-primary" type="button">Move to Cart</button>
+                <button class="btn btn-outline" type="button">Remove</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card summary-card">
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$698.00</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span>FREE</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Discount</span>
+          <span>$0.00</span>
+        </div>
+
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <span id="grandTotal">$698.00</span>
+        </div>
+
+        <label for="promo">Promo Code</label>
+        <input id="promo" class="promo-input" type="text" placeholder="Enter code" />
+
+        <button class="btn btn-outline full-width" type="button">Apply</button>
+        <button class="btn btn-primary full-width" type="button">Proceed to Checkout</button>
+      </aside>
+    </div>
+
+    <section class="section trending-section">
+      <h2>Trending Items</h2>
+
+      <div class="product-grid trending-grid">
+        <article class="product-card">
+          <img class="product-real-img" src="images/airfryer.png" alt="Philips Air Fryer" />
+          <h3>Philips Air Fryer</h3>
+          <p class="price">$299</p>
+          <p class="rating">★★★★☆ <span>(4.8)</span></p>
+          <a class="btn btn-primary" href="product.html">Add to Cart</a>
+        </article>
+
+        <article class="product-card">
+          <img class="product-real-img" src="images/pressureCooker.png" alt="LG Pressure Cooker" />
+          <h3>LG Pressure Cooker</h3>
+          <p class="price">$399</p>
+          <p class="rating">★★★★☆ <span>(4.7)</span></p>
+          <a class="btn btn-primary" href="product.html">Add to Cart</a>
+        </article>
+
+        <article class="product-card">
+          <img class="product-real-img" src="images/toaster.jpg" alt="De'Longhi Toaster" />
+          <h3>De'Longhi Toaster</h3>
+          <p class="price">$99</p>
+          <p class="rating">★★★★☆ <span>(4.6)</span></p>
+          <a class="btn btn-primary" href="product.html">Add to Cart</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>BigBazaar NZ</h3>
+        <p>Your trusted partner for quality home appliances in New Zealand.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="listing.html">Listing</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Customer Service</h4>
+        <ul>
+          <li>Help Center</li>
+          <li>Returns</li>
+          <li>Shipping Info</li>
+          <li>Warranty</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li>Email: support@bigbazaar.nz</li>
+          <li>Phone: 0800 123 456</li>
+          <li>Hours: Mon-Fri 9AM-6PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2026 BigBazaar NZ. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
